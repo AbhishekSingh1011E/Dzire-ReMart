@@ -1,0 +1,47 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                                                               ║
+║              🚀 PUSH TO GITHUB IN JUST 2 STEPS 🚀                             ║
+║                                                                               ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+I CANNOT push directly because only YOU can authenticate with YOUR GitHub account!
+
+But I made it SUPER SIMPLE - just 2 steps:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 1: GET YOUR TOKEN (1 MINUTE)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Click this: https://github.com/settings/tokens/new
+
+Fill in:
+- Note: Dzire ReMart
+- Expiration: 90 days
+- Scopes: ✓ repo
+
+Click "Generate token"
+
+COPY THE TOKEN (starts with ghp_...)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 2: RUN THE SCRIPT (30 SECONDS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Open Mac Terminal and paste this:
+
+cd /Users/abhisheksingh/ecom && ./SIMPLEST_PUSH.sh
+
+When it asks:
+- Username: AbhishekSingh1011E
+- Password: [Paste your token]
+
+DONE! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THAT'S IT! JUST 2 STEPS!
+
+Your code will be at: https://github.com/AbhishekSingh1011E/Dzire-ReMart
+
+═══════════════════════════════════════════════════════════════════════════════
+
