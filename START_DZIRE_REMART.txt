@@ -1,0 +1,59 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║          🚀 START DZIRE REMART - SIMPLE START 🚀          ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+✅ Setup completed! Now just start the server:
+
+──────────────────────────────────────────────────────────
+STEP 1: Open Mac Terminal (not Cursor!)
+──────────────────────────────────────────────────────────
+- Press: Cmd + Space
+- Type: Terminal
+- Press: Enter
+
+──────────────────────────────────────────────────────────
+STEP 2: Copy & Paste This ONE Command
+──────────────────────────────────────────────────────────
+
+cd /Users/abhisheksingh/ecom && bash fix-error.sh
+
+──────────────────────────────────────────────────────────
+WHAT THIS DOES:
+──────────────────────────────────────────────────────────
+✅ Kills old Node processes
+✅ Fixes file permissions
+✅ Fixes "too many open files" error
+✅ Fixes "operation not permitted" error
+✅ Starts Dzire ReMart on http://localhost:3000
+
+──────────────────────────────────────────────────────────
+YOU'LL SEE:
+──────────────────────────────────────────────────────────
+
+🔧 Fixing Dzire ReMart Issues...
+
+1️⃣ Killing all Node processes...
+2️⃣ Increasing file limit...
+3️⃣ Fixing .env.local permissions...
+4️⃣ Fixing file permissions...
+5️⃣ Starting Dzire ReMart server...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ ▲ Next.js 14.2.33
+  - Local:        http://localhost:3000
+
+ ✓ Ready in 2500ms
+
+──────────────────────────────────────────────────────────
+STEP 3: Open in Browser
+──────────────────────────────────────────────────────────
+1. Open browser
+2. Go to: http://localhost:3000
+3. Press: Cmd + Shift + R
+
+═══════════════════════════════════════════════════════════
+✨ YOU'LL SEE "DZIRE REMART" EVERYWHERE! 🎉
+═══════════════════════════════════════════════════════════

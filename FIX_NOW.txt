@@ -1,0 +1,84 @@
+╔═══════════════════════════════════════════════════════════╗
+║                                                           ║
+║              🚨 FIX DZIRE REMART NOW 🚨                   ║
+║                                                           ║
+╚═══════════════════════════════════════════════════════════╝
+
+YOUR PROBLEM:
+- Server not starting properly
+- Too many open files
+- Permission errors
+- Nothing showing in browser
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ SOLUTION - COPY & PASTE IN MAC TERMINAL:
+
+cd /Users/abhisheksingh/ecom && bash fix-error.sh
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+WHAT THIS DOES:
+1. ✅ Kills all old processes
+2. ✅ Frees up ports 3000, 3001, 3002
+3. ✅ Increases file limit to 10240
+4. ✅ Fixes .env.local permissions
+5. ✅ Fixes all file permissions
+6. ✅ Clears Next.js cache
+7. ✅ Starts server properly
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YOU'LL SEE:
+
+🔧 FIXING DZIRE REMART - COMPLETE FIX 🔧
+
+1️⃣  Killing all Node processes...
+   ✅ Killed old processes
+
+2️⃣  Freeing up ports...
+   ✅ Ports cleared
+
+3️⃣  Increasing file limit...
+   ✅ File limit set to: 10240
+
+4️⃣  Fixing .env.local permissions...
+   ✅ .env.local permissions fixed
+
+5️⃣  Fixing all file permissions...
+   ✅ Permissions fixed
+
+6️⃣  Cleaning caches...
+   ✅ Next.js cache cleared
+
+7️⃣  Checking node_modules...
+   ✅ node_modules exists
+
+8️⃣  Starting Dzire ReMart...
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   🚀 Server will start on http://localhost:3000
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ ▲ Next.js 14.2.33
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2500ms
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+THEN:
+1. Open browser
+2. Go to: http://localhost:3000
+3. Press: Cmd + Shift + R
+
+═══════════════════════════════════════════════════════════
+✨ DZIRE REMART WILL SHOW! 🎉
+═══════════════════════════════════════════════════════════
+
+IMPORTANT:
+- Use Mac Terminal (NOT Cursor terminal)
+- Wait for "✓ Ready in XXXXms"
+- Don't close the terminal after it starts!
+
